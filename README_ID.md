@@ -122,3 +122,5 @@ Struktur respons Langflow dapat berbeda menurut versi dan output Flow. Buka log 
 ## G. Batasan paket ini
 
 Paket ini adalah starter integrasi chatbot, bukan salinan penuh website ShoesKicks, bukan konfigurasi Flow Langflow, dan bukan server Langflow. Halaman `index.html` hanya untuk menguji widget. Katalog, booking, tracking, dan Supabase tetap perlu dipasang dari project website utama.
+
+Vercel deployment trigger.
