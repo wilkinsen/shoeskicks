@@ -1,0 +1,26 @@
+.header-actions{display:flex;align-items:center;justify-content:flex-end;gap:16px;min-width:max-content;flex:0 0 auto}
+.auth-links{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.auth-links a,.auth-links button{font:600 12px/1.2 'DM Sans',sans-serif;color:#252525;text-decoration:none}
+.auth-links a:hover,.auth-links button:hover{color:#b9850c}
+.auth-links .nav-logout{border:0;background:transparent;cursor:pointer;padding:0}
+.header-actions .header-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;flex:0 0 auto}
+.branch-hours-note{display:block;color:#8a8173;font-size:11px;line-height:1.6;margin-top:7px}
+.history-wrap{width:min(100% - 32px,1000px);margin:auto;padding:42px 0}
+.history-header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:28px 0 32px}
+.history-header h1{font-size:clamp(32px,5vw,54px);margin:8px 0}
+.history-header p{color:#777}
+.history-list{display:grid;gap:16px}
+.history-card,.empty-state{background:#fff;border:1px solid #e9e4da;border-radius:14px;padding:24px}
+.history-card-top,.history-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.booking-code{font-weight:700}
+.status-pill{border-radius:30px;padding:7px 12px;background:#fff2cc;color:#80600a;font-size:12px;font-weight:700}
+.history-card h2{margin:20px 0 8px;font-size:20px}
+.history-card p,.history-meta{color:#777;font-size:14px}
+.history-meta{border-top:1px solid #eee;padding-top:14px;margin-top:14px}
+.history-meta strong{color:#222}
+.empty-state{text-align:center;padding:54px 24px}
+.empty-state h2{font-size:25px;margin:12px 0}
+.empty-state p{color:#777;max-width:480px;margin:0 auto 22px;line-height:1.7}
+.empty-icon{font-size:32px;color:#c79518}
+.empty-state .header-cta{display:inline-flex;text-decoration:none;padding:13px 18px;background:#eab82c;color:#171717;font-weight:700}
+@media(max-width:700px){.header-actions{gap:8px}.auth-links{gap:8px}.auth-links a,.auth-links button{font-size:11px}.header-actions .header-cta{padding:10px 12px;font-size:10px}.history-header{align-items:flex-start;flex-direction:column}}

@@ -1,0 +1,62 @@
+.auth-page,
+.history-page {
+  min-height: 100vh;
+  background: #f8f7f3;
+  color: #171717;
+}
+.auth-page { display: grid; place-items: center; padding: 32px 16px; }
+.auth-card { width: min(100%, 460px); padding: 40px; background: #fff; border: 1px solid #e8e6df; border-radius: 18px; }
+.auth-card h1,.history-header h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 18px 0 10px; }
+.auth-card p { color: #777; line-height: 1.6; }
+.auth-back { display: inline-block; margin-bottom: 28px; color: #555; text-decoration: none; }
+.auth-card form { display: grid; gap: 12px; margin-top: 28px; }
+.auth-card label { font-weight: 600; font-size: 14px; }
+.auth-card input { width: 100%; min-height: 48px; border: 1px solid #ddd; border-radius: 8px; padding: 12px; font: inherit; margin-bottom: 10px; }
+.auth-card button { width: 100%; margin-top: 12px; }
+.auth-message { min-height: 24px; font-size: 14px; }
+.is-error { color: #c62828 !important; }
+.is-success { color: #247a42 !important; }
+
+/* Header actions: login links and booking CTA stay on one row without overlap. */
+.header-actions { display: flex; align-items: center; justify-content: flex-end; gap: 18px; flex: 0 0 auto; min-width: max-content; }
+.auth-links { display: flex; align-items: center; justify-content: flex-end; gap: 12px; white-space: nowrap; }
+.auth-links a,.nav-logout { color: #292929; text-decoration: none; font: 600 12px/1.2 'DM Sans', sans-serif; }
+.auth-links a:hover,.nav-logout:hover { color: #a8780c; }
+.nav-logout { border: 0; background: transparent; cursor: pointer; padding: 0; }
+.header-actions .header-cta { display: inline-flex; align-items: center; justify-content: center; gap: 12px; white-space: nowrap; flex: 0 0 auto; }
+.header-actions .header-cta span { margin: 0; }
+
+.history-wrap { width: min(100% - 32px, 1000px); margin: auto; padding: 50px 0; }
+.history-header { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 35px; }
+.history-list { display: grid; gap: 16px; }
+.history-card { background: #fff; border: 1px solid #e8e6df; border-radius: 14px; padding: 24px; }
+.history-card-top,.history-meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.booking-code { font-weight: 700; }
+.status-pill { background: #fff3cd; color: #805d00; border-radius: 30px; padding: 7px 12px; font-size: 12px; font-weight: 700; }
+.history-card h2 { font-size: 20px; margin: 20px 0 8px; }
+.history-card p,.history-meta { color: #777; font-size: 14px; }
+.history-meta { padding-top: 12px; margin-top: 12px; border-top: 1px solid #eee; }
+.history-meta strong { color: #171717; }
+.empty-state { background: #fff; padding: 40px; text-align: center; border-radius: 14px; }
+.booking-estimate { background: #f7f5ef; border-radius: 10px; padding: 18px; margin: 20px 0; }
+.booking-estimate strong { font-size: 24px; }
+
+@media (max-width: 850px) {
+  .site-header { gap: 16px; }
+  .header-actions { gap: 12px; }
+  .auth-links { gap: 9px; }
+}
+@media (max-width: 650px) {
+  .site-header { gap: 8px; }
+  .header-actions { gap: 8px; }
+  .auth-links { gap: 8px; }
+  .auth-links a,.nav-logout { font-size: 11px; }
+  .header-actions .header-cta { padding: 11px 10px; font-size: 10px; }
+  .header-actions .header-cta span { display: none; }
+}
+@media (max-width: 390px) {
+  .header-actions { gap: 6px; }
+  .auth-links a,.nav-logout { font-size: 10px; }
+  .header-actions .header-cta { padding: 10px 8px; font-size: 9px; }
+  .menu-toggle { margin-right: 4px !important; }
+}

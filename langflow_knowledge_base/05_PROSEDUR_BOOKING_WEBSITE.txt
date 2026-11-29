@@ -1,0 +1,39 @@
+PROSEDUR BOOKING SHOESKICKS
+
+Pelanggan dapat membuat booking melalui website ShoesKicks tanpa harus membuat akun pelanggan.
+
+LANGKAH BOOKING
+1. Buka website ShoesKicks.
+2. Masuk ke bagian Booking.
+3. Pilih layanan yang dibutuhkan.
+4. Pilih cabang yang diinginkan.
+5. Isi nama pelanggan.
+6. Isi nomor WhatsApp aktif.
+7. Isi informasi sepatu atau catatan kondisi sepatu jika diminta.
+8. Pilih tanggal atau jadwal yang tersedia pada website.
+9. Periksa kembali seluruh informasi.
+10. Kirim booking.
+11. Simpan kode booking yang ditampilkan oleh sistem.
+
+DATA YANG DIBUTUHKAN
+- Nama pelanggan.
+- Nomor WhatsApp aktif.
+- Layanan yang dipilih.
+- Cabang yang dipilih.
+- Jadwal yang tersedia.
+- Catatan kondisi sepatu jika diperlukan.
+
+SETELAH BOOKING
+Pelanggan perlu menyimpan kode booking. Kode tersebut digunakan untuk membantu proses pengecekan
+pesanan dan tracking.
+
+PENTING
+- Mengisi formulir belum tentu berarti booking berhasil.
+- Booking dinyatakan berhasil setelah website menampilkan konfirmasi atau kode booking.
+- Jika pelanggan tidak menerima kode booking, periksa kembali halaman konfirmasi atau hubungi customer service.
+- Jangan mengirimkan sepatu sebelum memahami instruksi penyerahan yang diberikan.
+- Perubahan jadwal bergantung pada kapasitas cabang.
+
+JAWABAN UNTUK PELANGGAN
+Jika pelanggan bertanya cara booking, jelaskan langkah-langkah di atas dengan ringkas dan arahkan ke
+menu Booking pada website ShoesKicks.

@@ -1,0 +1,51 @@
+TRACKING, STATUS PESANAN, PEMBAYARAN, DAN PENGAMBILAN
+
+TRACKING PESANAN
+Pelanggan dapat mengecek perkembangan pesanan melalui menu Tracking pada website ShoesKicks.
+
+INFORMASI YANG DIPERLUKAN
+- Kode booking.
+- Nomor WhatsApp yang digunakan saat booking.
+
+LANGKAH TRACKING
+1. Buka website ShoesKicks.
+2. Pilih menu Tracking.
+3. Masukkan kode booking.
+4. Masukkan nomor WhatsApp yang terdaftar pada booking.
+5. Tekan tombol Cari atau Lacak.
+6. Periksa status yang ditampilkan sistem.
+
+STATUS PESANAN YANG DIGUNAKAN
+- Menunggu Konfirmasi: booking telah dikirim dan menunggu pemeriksaan.
+- Booking Dikonfirmasi: pesanan telah dikonfirmasi oleh ShoesKicks.
+- Menunggu Sepatu: pelanggan perlu menyerahkan sepatu sesuai instruksi.
+- Sepatu Diterima: sepatu telah diterima oleh cabang.
+- Dalam Pengerjaan: sepatu sedang diproses.
+- Quality Check: hasil pengerjaan sedang diperiksa.
+- Siap Diambil: sepatu dapat diambil sesuai instruksi cabang.
+- Selesai: pesanan telah diselesaikan.
+- Dibatalkan: pesanan dibatalkan.
+
+Catatan: KicksBot hanya boleh menyebut status aktual jika status tersebut diperoleh dari sistem tracking.
+Knowledge Base ini menjelaskan arti status, bukan menyimpan status transaksi pelanggan.
+
+PEMBAYARAN
+Pelanggan mengikuti metode dan instruksi pembayaran yang ditampilkan atau disampaikan oleh ShoesKicks
+pada saat konfirmasi pesanan. Bukti pembayaran dapat diminta sesuai prosedur transaksi.
+
+Jangan mengarang nomor rekening, QRIS, akun e-wallet, atau instruksi transfer. Jangan meminta PIN atau OTP.
+
+PENGAMBILAN
+Jika status menunjukkan Siap Diambil, pelanggan dapat mengikuti instruksi pengambilan dari cabang.
+Pelanggan disarankan membawa kode booking atau menunjukkan bukti pesanan.
+
+PENGIRIMAN
+Jika tersedia opsi pengantaran, biaya dan jadwal harus dikonfirmasi terlebih dahulu oleh customer service.
+Jangan menjanjikan layanan antar-jemput atau tarif pengiriman yang belum dikonfirmasi.
+
+KENDALA TRACKING
+Jika kode booking tidak ditemukan:
+1. Pastikan kode booking diketik dengan benar.
+2. Pastikan nomor WhatsApp sama dengan nomor saat booking.
+3. Coba kembali beberapa saat kemudian.
+4. Jika tetap gagal, hubungi customer service dan siapkan kode booking.

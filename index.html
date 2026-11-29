@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="ShoesKicks — layanan perawatan dan pembersihan sepatu. Rawat sepatu kesayanganmu bersama kami.">
+  <title>ShoesKicks — Sneaker Care Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/chatbot.css">
+  <link rel="stylesheet" href="/css/supabase.css">
+  <script type="module" src="/js/app.js"></script>
+  <script type="module" src="/js/booking.js"></script>
+  <script src="/js/chatbot.js" defer></script>
+  <link rel="stylesheet" href="/css/header-auth-catalog.css">
+</head>
+<body>
+  <div class="announcement">YOUR SHOES, OUR CARE <span>•</span> Sneaker care made simple</div>
+  <header class="site-header">
+
+    <a class="brand" href="#home" aria-label="ShoesKicks beranda">
+      <span class="brand-mark">S<span>K</span></span>
+      <span>
+        SHOES<span class="brand-light">KICKS</span>
+        <small>SNEAKER CARE STUDIO</small>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      aria-label="Buka navigasi"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+      <a href="#home">Beranda</a>
+      <a href="#services">Layanan</a>
+      <a href="#process">Cara Kerja</a>
+      <a href="#gallery">Hasil Perawatan</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <div class="auth-links" data-auth-links>
+        <a href="login.html">Masuk</a>
+      </div>
+
+      <a class="header-cta" href="#booking">
+        Booking Sekarang <span>↗</span>
+      </a>
+
+    </div>
+
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> SNEAKER CARE SPECIALIST</div>
+        <h1>Keep your kicks<br><em>looking fresh.</em></h1>
+        <p>Sepatu favoritmu layak mendapatkan perawatan terbaik. Bersihkan, rawat, dan kembalikan rasa percaya dirimu bersama ShoesKicks.</p>
+        <div class="hero-actions"><a class="btn btn-dark" href="#booking">Pesan layanan <span>↗</span></a><a class="text-link" href="#services">Jelajahi layanan <span>↓</span></a></div>
+        <div class="hero-proof"><div class="proof-avatars"><b>SK</b><b>+</b><b>✓</b></div><span><strong>Care for every pair.</strong><br>Perawatan sesuai karakter material sepatu.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image" role="img" aria-label="Sepatu sneaker putih bersih"></div>
+        <div class="floating-note"><span class="note-icon">✦</span><div><strong>Fresh starts here.</strong><small>Give your shoes a new life.</small></div></div>
+        <div class="hero-index">01 <span>/</span> SHOESKICKS</div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div><strong>01</strong><span>Perawatan sesuai material</span></div><div><strong>02</strong><span>Proses transparan</span></div><div><strong>03</strong><span>Praktis untuk pelanggan</span></div><div><strong>04</strong><span>Customer care dengan KicksBot</span></div></section>
+
+    <section class="section-wrap services-section" id="services">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> WHAT WE DO</div><h2>Care that goes<br><em>the extra mile.</em></h2></div><p>Dari pembersihan rutin hingga perawatan material khusus, pilih layanan yang sesuai dengan kondisi sepatu kamu.</p></div>
+      <div class="service-grid" id="service-grid">
+        <article class="service-card"><div class="service-number">01 / CLEAN</div><div class="service-icon">✧</div><h3>Fast Cleaning</h3><p>Membersihkan debu dan kotoran ringan pada permukaan upper dan outsole.</p><div class="service-bottom"><strong>Rp35.000<span> / pasang</span></strong><span class="duration">± 1 hari kerja</span></div><button class="choose-service" data-service="Fast Cleaning">Pilih layanan <span>↗</span></button></article>
+        <article class="service-card featured"><div class="service-number">02 / DEEP CARE</div><div class="service-icon">✦</div><h3>Deep Cleaning</h3><p>Pembersihan menyeluruh untuk kotoran sedang hingga berat pada sepatu.</p><div class="service-bottom"><strong>Rp60.000<span> / pasang</span></strong><span class="duration">2–3 hari kerja</span></div><button class="choose-service" data-service="Deep Cleaning">Pilih layanan <span>↗</span></button></article>
+        <article class="service-card"><div class="service-number">03 / BRIGHTEN</div><div class="service-icon">✳</div><h3>Whitening Treatment</h3><p>Perawatan untuk membantu mengembalikan tampilan cerah pada bagian sepatu yang sesuai.</p><div class="service-bottom"><strong>Rp55.000<span> / pasang</span></strong><span class="duration">Konfirmasi saat booking</span></div><button class="choose-service" data-service="Whitening Treatment">Pilih layanan <span>↗</span></button></article>
+        <article class="service-card"><div class="service-number">04 / RESTORE</div><div class="service-icon">◇</div><h3>Unyellowing Treatment</h3><p>Perawatan untuk membantu mengurangi tampilan menguning pada bagian tertentu.</p><div class="service-bottom"><strong>Rp75.000<span> / pasang</span></strong><span class="duration">Konfirmasi saat booking</span></div><button class="choose-service" data-service="Unyellowing Treatment">Pilih layanan <span>↗</span></button></article>
+        <article class="service-card"><div class="service-number">05 / MATERIAL CARE</div><div class="service-icon">⌁</div><h3>Suede & Nubuck Care</h3><p>Perawatan khusus untuk karakter material suede dan nubuck.</p><div class="service-bottom"><strong>Rp65.000<span> / pasang</span></strong><span class="duration">Konfirmasi saat booking</span></div><button class="choose-service" data-service="Suede & Nubuck Care">Pilih layanan <span>↗</span></button></article>
+        <article class="service-card"><div class="service-number">06 / LEATHER CARE</div><div class="service-icon">◈</div><h3>Leather Care</h3><p>Perawatan untuk membantu menjaga kebersihan dan tampilan sepatu berbahan kulit.</p><div class="service-bottom"><strong>Rp70.000<span> / pasang</span></strong><span class="duration">Konfirmasi saat booking</span></div><button class="choose-service" data-service="Leather Care">Pilih layanan <span>↗</span></button></article>
+      </div>
+      <p class="section-footnote">Harga ditampilkan berdasarkan katalog ShoesKicks. Kondisi sepatu dan kebutuhan treatment dapat dikonfirmasi kembali oleh tim sebelum pengerjaan.</p>
+    </section>
+
+    <section class="process-section" id="process"><div class="section-wrap">
+      <div class="section-heading light"><div><div class="eyebrow"><span></span> SIMPLE STEPS</div><h2>From worn to<br><em>wow in 4 steps.</em></h2></div><p>Proses yang mudah dan jelas agar kamu tahu apa yang perlu dilakukan dari awal sampai akhir.</p></div>
+      <div class="steps"><article><b>01</b><div class="step-symbol">⌕</div><h3>Pilih layanan</h3><p>Tentukan treatment berdasarkan kebutuhan dan kondisi sepatu.</p></article><article><b>02</b><div class="step-symbol">▤</div><h3>Isi booking</h3><p>Lengkapi informasi kontak, sepatu, dan layanan pilihan.</p></article><article><b>03</b><div class="step-symbol">✧</div><h3>Konfirmasi</h3><p>Tim ShoesKicks menghubungi untuk konfirmasi detail pesanan.</p></article><article><b>04</b><div class="step-symbol">✓</div><h3>Sepatu kembali fresh</h3><p>Nikmati sepatu yang sudah mendapatkan perawatan.</p></article></div>
+    </div></section>
+
+    <section class="section-wrap gallery-section" id="gallery">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> THE CARE GALLERY</div><h2>Every pair has<br><em>a comeback story.</em></h2></div><p>Perawatan yang tepat dimulai dengan memahami material dan kondisi sepatu. Konsultasikan kebutuhan sepatu kamu dengan KicksBot.</p></div>
+      <div class="gallery-grid"><div class="gallery-tile gallery-one"><span>01 / SNEAKER CARE</span></div><div class="gallery-tile gallery-two"><span>02 / DETAIL CLEANING</span></div><div class="gallery-tile gallery-three"><span>03 / MATERIAL CARE</span></div></div>
+    </section>
+
+    <section class="booking-section" id="booking"><div class="section-wrap booking-layout">
+      <div class="booking-copy">
+        <div class="eyebrow"><span></span> READY FOR A RESET?</div>
+        <h2>Let's give your<br><em>shoes some love.</em></h2>
+        <p>Ceritakan kebutuhan sepatu kamu. Pilih treatment, isi detail sepatu, lalu kirim permintaan booking. Tim ShoesKicks perlu mengonfirmasi jadwal dan detail pesanan sebelum booking diterima.</p>
+        <div class="booking-contact"><span>✉</span><div><strong>Belum yakin memilih treatment?</strong><small>Kamu bisa konsultasi terlebih dahulu melalui KicksBot.</small></div></div>
+        <div class="booking-assurance"><span>✓</span> Data booking dapat ditinjau kembali sebelum dikirim.</div>
+      </div>
+      <form class="booking-form" id="booking-form">
+
+  <div class="form-top">
+    <span>BOOKING REQUEST</span>
+    <span>01 — 08</span>
+  </div>
+
+    <!-- NAMA DAN NOMOR TELEPON -->
+    <div class="form-row">
+
+      <div>
+        <label for="customer-name">
+          Nama lengkap <i>*</i>
+        </label>
+
+        <input
+          id="customer-name"
+          name="name"
+          type="text"
+          placeholder="Nama kamu"
+          autocomplete="name"
+          minlength="2"
+          maxlength="80"
+          required
+        >
+      </div>
+
+      <div>
+        <label for="customer-phone">
+          Nomor WhatsApp <i>*</i>
+        </label>
+
+        <input
+          id="customer-phone"
+          name="phone"
+          type="tel"
+          placeholder="08xxxxxxxxxx"
+          autocomplete="tel"
+          required
+        >
+      </div>
+
+    </div>
+
+    <!-- PILIH CABANG -->
+    <label for="branch-select">
+      Pilih cabang ShoesKicks <i>*</i>
+    </label>
+
+    <select
+      id="branch-select"
+      name="branch_id"
+      required
+    >
+      <option value="">Pilih cabang ShoesKicks</option>
+    </select>
+
+    <!-- INFORMASI SEPATU -->
+    <label for="shoe-brand">
+      Merek / model sepatu <i>*</i>
+    </label>
+
+    <input
+      id="shoe-brand"
+      name="shoe"
+      type="text"
+      placeholder="Contoh: Nike Air Force 1"
+      required
+      maxlength="100"
+    >
+
+    <label for="shoe-material">
+      Material sepatu
+    </label>
+
+    <select
+      id="shoe-material"
+      name="material"
+    >
+      <option value="">Pilih material</option>
+      <option value="Canvas">Canvas</option>
+      <option value="Leather">Leather</option>
+      <option value="Suede">Suede</option>
+      <option value="Mesh">Mesh</option>
+      <option value="Synthetic">Synthetic</option>
+      <option value="Other">Lainnya / Tidak tahu</option>
+    </select>
+
+    <!-- PILIH LAYANAN DAN JUMLAH -->
+    <div class="form-row">
+
+      <div>
+        <label for="service-select">
+          Pilih layanan <i>*</i>
+        </label>
+
+        <select
+          id="service-select"
+          name="service"
+          required
+        >
+          <option value="">Pilih layanan</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="shoe-qty">
+          Jumlah pasang <i>*</i>
+        </label>
+
+        <input
+          id="shoe-qty"
+          type="number"
+          name="quantity"
+          min="1"
+          max="10"
+          value="1"
+          required
+        >
+      </div>
+
+    </div>
+
+    <!-- TANGGAL DAN WAKTU -->
+    <div class="form-row">
+
+      <div>
+        <label for="booking-date">
+          Tanggal rencana <i>*</i>
+        </label>
+
+        <input
+          id="booking-date"
+          name="date"
+          type="date"
+          required
+        >
+      </div>
+
+      <div>
+        <label for="booking-time">
+          Preferensi waktu
+        </label>
+
+        <input
+          id="booking-time"
+          name="time"
+          type="time"
+          min="09:00"
+          max="20:00"
+        >
+        <small id="branch-hours-note" class="branch-hours-note">
+          Jam operasional: Senin–Sabtu 09.00–20.00 WIB; Minggu 10.00–18.00 WIB.
+          Pilih tanggal untuk menyesuaikan rentang waktu.
+        </small>
+      </div>
+
+    </div>
+
+    <!-- UPLOAD FOTO -->
+    <label for="shoe-photo">
+      Upload foto sepatu
+      <span>(opsional)</span>
+    </label>
+
+    <input
+      id="shoe-photo"
+      name="photo"
+      type="file"
+      accept="image/png,image/jpeg,image/webp"
+    >
+
+    <small class="privacy-note">
+      Format JPG, PNG, atau WEBP. Maksimal 5 MB.
+    </small>
+
+    <!-- ESTIMASI HARGA -->
+    <div class="estimate-panel booking-estimate">
+      <div>
+        <span>Estimasi biaya layanan</span>
+        <small id="estimate-note">
+          Pilih layanan untuk melihat estimasi.
+        </small>
+      </div>
+
+      <strong id="booking-estimate">—</strong>
+    </div>
+
+    <!-- CATATAN -->
+    <label for="shoe-notes">
+      Catatan kondisi sepatu
+      <span>(opsional)</span>
+    </label>
+
+    <textarea
+      id="shoe-notes"
+      name="notes"
+      rows="3"
+      maxlength="500"
+      placeholder="Contoh: noda lumpur di outsole, bagian midsole menguning..."
+    ></textarea>
+
+    <!-- PESAN STATUS -->
+    <p
+      class="form-message"
+      id="form-message"
+      role="status"
+      aria-live="polite"
+    ></p>
+
+    <!-- TOMBOL KIRIM -->
+    <button
+      class="btn btn-dark submit-booking"
+      type="submit"
+    >
+      Kirim Booking <span>↗</span>
+    </button>
+
+    <small class="privacy-note">
+      Permintaan booking akan menunggu konfirmasi tim ShoesKicks.
+    </small>
+
+  </form>
+    <section
+      class="booking-result"
+      id="booking-result"
+      hidden
+      aria-live="polite"
+    >
+
+      <div class="result-icon">✓</div>
+
+      <div class="eyebrow">
+        BOOKING REQUEST SAVED
+      </div>
+
+      <h3>Permintaan booking berhasil dikirim.</h3>
+
+      <p id="booking-result-text"></p>
+
+      <div class="booking-summary">
+
+        <p>
+          Kode booking:
+          <strong id="booking-result-code"></strong>
+        </p>
+
+        <p>
+          Estimasi selesai:
+          <strong id="booking-result-estimate"></strong>
+        </p>
+
+      </div>
+
+      <div class="result-actions">
+
+        <a
+          href="history.html"
+          class="btn btn-dark"
+        >
+          Lihat Riwayat Booking
+        </a>
+
+        <button
+          class="text-link"
+          id="new-booking"
+          type="button"
+        >
+          Buat booking lain ↗
+        </button>
+
+      </div>
+
+      <p class="privacy-note">
+        Status booking saat ini: Menunggu Konfirmasi.
+        Tim ShoesKicks akan mengonfirmasi detail pesanan.
+      </p>
+
+    </section>
+    </div></section>
+
+    <section class="faq-section section-wrap" id="faq"><div class="section-heading"><div><div class="eyebrow"><span></span> GOOD TO KNOW</div><h2>Questions? We've<br><em>got you covered.</em></h2></div><p>Temukan jawaban singkat untuk pertanyaan umum. Untuk informasi yang lebih spesifik, KicksBot siap membantu.</p></div>
+      <div class="faq-list">
+        <details><summary>Bagaimana cara memilih layanan yang tepat?<span>＋</span></summary><p>Pilih berdasarkan kondisi dan material sepatu. Jika belum yakin, ceritakan kondisi sepatu kepada KicksBot untuk mendapatkan arahan berdasarkan katalog layanan.</p></details>
+        <details><summary>Berapa lama proses pengerjaan?<span>＋</span></summary><p>Fast Cleaning diperkirakan 1 hari kerja dan Deep Cleaning 2–3 hari kerja. Estimasi treatment lainnya perlu dikonfirmasi oleh tim.</p></details>
+        <details><summary>Apakah harga dihitung per pasang?<span>＋</span></summary><p>Ya, harga layanan yang tercantum pada halaman ini dihitung per pasang sepatu.</p></details>
+        <details><summary>Apakah booking langsung terkonfirmasi setelah mengisi form?<span>＋</span></summary><p>Belum. Form ini menyiapkan permintaan booking. Tim ShoesKicks perlu menghubungi dan mengonfirmasi detail pesanan terlebih dahulu.</p></details>
+      </div>
+    </section>
+    <section class="bot-banner"><div class="section-wrap bot-banner-inner"><div><div class="eyebrow"><span></span> MEET YOUR DIGITAL ASSISTANT</div><h2>Need a quick answer?<br><em>Ask KicksBot.</em></h2><p>Tanya layanan, harga, estimasi pengerjaan, dan tips perawatan sepatu melalui chatbot ShoesKicks.</p></div><button class="btn btn-yellow" id="open-bot" type="button">Chat dengan KicksBot <span>↗</span></button></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="section-wrap footer-main"><a class="brand brand-footer" href="#home"><span class="brand-mark">S<span>K</span></span><span>SHOES<span class="brand-light">KICKS</span><small>SNEAKER CARE STUDIO</small></span></a><p>Keep your kicks looking fresh.<br>Care for every pair.</p><div class="footer-links"><a href="#services">Layanan</a><a href="#booking">Booking</a><a href="#faq">FAQ</a><button id="footer-chat" type="button">KicksBot</button></div></div><div class="section-wrap footer-bottom"><span>© <span id="year"></span> ShoesKicks. All rights reserved.</span><span>Made for sneaker lovers.</span></div></footer>
+
+  <button id="chat-toggle" type="button" aria-label="Buka KicksBot">💬 Chat KicksBot</button>
+  <section id="chat-panel" hidden aria-label="Chat KicksBot">
+    <header class="chat-header"><div><strong>KicksBot</strong><small>Customer Service ShoesKicks</small></div><button id="chat-close" type="button" aria-label="Tutup chat">×</button></header>
+    <div id="chat-messages" aria-live="polite"><div class="chat-bubble bot">Halo Kak! 👋 Saya KicksBot. Ada yang bisa saya bantu mengenai layanan ShoesKicks?</div></div>
+    <form id="chat-form"><input id="chat-message" type="text" maxlength="4000" placeholder="Tulis pertanyaan..." autocomplete="off" required aria-label="Tulis pertanyaan untuk KicksBot"><button id="chat-send" type="submit">Kirim</button></form>
+  </section>
+</body>
+</html>

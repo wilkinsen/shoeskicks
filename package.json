@@ -1,0 +1,13 @@
+{
+  "name": "shoeskicks-langflow-integration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShoesKicks customer website starter with secure Langflow chatbot proxy",
+  "scripts": {},
+  "devDependencies": {
+    "vercel": "^68.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
