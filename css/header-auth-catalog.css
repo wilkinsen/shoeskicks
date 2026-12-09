@@ -1,26 +1,38 @@
-.header-actions{display:flex;align-items:center;justify-content:flex-end;gap:16px;min-width:max-content;flex:0 0 auto}
-.auth-links{display:flex;align-items:center;gap:12px;white-space:nowrap}
-.auth-links a,.auth-links button{font:600 12px/1.2 'DM Sans',sans-serif;color:#252525;text-decoration:none}
-.auth-links a:hover,.auth-links button:hover{color:#b9850c}
-.auth-links .nav-logout{border:0;background:transparent;cursor:pointer;padding:0}
-.header-actions .header-cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;flex:0 0 auto}
-.branch-hours-note{display:block;color:#8a8173;font-size:11px;line-height:1.6;margin-top:7px}
-.history-wrap{width:min(100% - 32px,1000px);margin:auto;padding:42px 0}
-.history-header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:28px 0 32px}
-.history-header h1{font-size:clamp(32px,5vw,54px);margin:8px 0}
-.history-header p{color:#777}
-.history-list{display:grid;gap:16px}
-.history-card,.empty-state{background:#fff;border:1px solid #e9e4da;border-radius:14px;padding:24px}
+/* Header/auth/catalog shared components. Selectors retained for existing JS output. */
+.header-actions{display:flex;align-items:center;justify-content:flex-end;gap:20px;min-width:0}
+.auth-links{display:flex;align-items:center;gap:15px;white-space:nowrap}
+.auth-links a,.auth-links button,.nav-logout{color:#53647D;font-size:11px;font-weight:700;text-decoration:none}
+.auth-links a:hover,.auth-links button:hover,.nav-logout:hover{color:#174EA6}
+.auth-links .nav-logout{padding:0;border:0;background:none;cursor:pointer}
+.header-actions .header-cta{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.branch-hours-note{display:block;margin-top:7px;color:#8190A5;font-size:9px;line-height:1.6}
+.history-list{display:grid;gap:13px}
+.history-wrap{width:min(calc(100% - 40px),1050px);margin:auto;padding:clamp(30px,6vw,65px) 0}
+.history-header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:10px 0 36px}
+.history-header h1{font-size:clamp(36px,5vw,58px);margin:17px 0 10px}
+.history-header p{color:#667085}
+.history-list{display:grid;gap:13px}
+.history-card,.empty-state{padding:25px;border:1px solid #DCE5F1;background:#fff;box-shadow:0 8px 28px rgba(16,47,94,.04)}
 .history-card-top,.history-meta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.booking-code{font-weight:700}
-.status-pill{border-radius:30px;padding:7px 12px;background:#fff2cc;color:#80600a;font-size:12px;font-weight:700}
-.history-card h2{margin:20px 0 8px;font-size:20px}
-.history-card p,.history-meta{color:#777;font-size:14px}
-.history-meta{border-top:1px solid #eee;padding-top:14px;margin-top:14px}
-.history-meta strong{color:#222}
-.empty-state{text-align:center;padding:54px 24px}
-.empty-state h2{font-size:25px;margin:12px 0}
-.empty-state p{color:#777;max-width:480px;margin:0 auto 22px;line-height:1.7}
-.empty-icon{font-size:32px;color:#c79518}
-.empty-state .header-cta{display:inline-flex;text-decoration:none;padding:13px 18px;background:#eab82c;color:#171717;font-weight:700}
-@media(max-width:700px){.header-actions{gap:8px}.auth-links{gap:8px}.auth-links a,.auth-links button{font-size:11px}.header-actions .header-cta{padding:10px 12px;font-size:10px}.history-header{align-items:flex-start;flex-direction:column}}
+.booking-code{font-weight:900;color:#174EA6}.status-pill{padding:7px 11px;border:1px solid #F1D88A;background:#FFF8E5;color:#87640A;font-size:9px;font-weight:900}
+.history-card h2{margin:18px 0 7px;color:#102F5E;font-size:20px}
+.history-card p,.history-meta{color:#667085;font-size:10px}
+.history-meta{margin-top:15px;padding-top:13px;border-top:1px solid #E7EDF5}
+.history-meta strong{color:#172B4D}
+.empty-state{text-align:center;padding:55px 24px}.empty-state h2{font-size:24px;color:#102F5E}.empty-state p{max-width:470px;margin:0 auto 22px;color:#667085;line-height:1.8}.empty-icon{font-size:34px;color:#174EA6}
+.empty-state .header-cta{display:inline-flex;padding:13px 18px;background:#174EA6;color:white;font-weight:900;text-decoration:none}
+@media(max-width:700px){.header-actions{gap:9px}.auth-links{gap:9px}.history-header{align-items:flex-start;flex-direction:column}.history-card{padding:19px}.history-meta{align-items:flex-start}}
+
+
+/* Account/history typography and text-only brand */
+.brand-mark{display:none!important}
+.brand{font-size:22px!important;gap:0!important}
+.brand small{font-size:11px!important}
+.auth-links a,.auth-links button,.nav-logout{font-size:14px!important}
+.branch-hours-note{font-size:12px!important}
+.history-header h1{font-size:clamp(40px,5.5vw,64px)!important}
+.history-header p,.history-card p,.history-meta,.empty-state p{font-size:15px!important;line-height:1.8!important}
+.booking-code{font-size:13px!important}.status-pill{font-size:12px!important}
+.history-card h2,.empty-state h2{font-size:24px!important}
+.empty-state .header-cta{font-size:14px!important}
+@media(max-width:700px){.auth-links a,.auth-links button{font-size:13px!important}.history-header h1{font-size:clamp(36px,10vw,48px)!important}.history-header p,.history-card p,.history-meta,.empty-state p{font-size:14px!important}}
